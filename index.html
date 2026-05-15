@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Scoops — Freshly Scooped Happiness</title>
+<meta name="description" content="Premium artisan ice cream made with love, fresh ingredients, and a sprinkle of joy." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:wght@600;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- PAGE LOADER (opening animation) -->
+<div class="loader" id="loader">
+  <div class="loader-cone">
+    <div class="scoop scoop-1"></div>
+    <div class="scoop scoop-2"></div>
+    <div class="scoop scoop-3"></div>
+    <div class="cone"></div>
+  </div>
+  <div class="loader-text">
+    <span>S</span><span>c</span><span>o</span><span>o</span><span>p</span><span>s</span>
+  </div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-left">
+      <span><i class="fa-solid fa-location-dot"></i> Find a Store</span>
+      <span><i class="fa-solid fa-truck-fast"></i> Order Tracking</span>
+    </div>
+    <div class="topbar-center">🍦 FREE SHIPPING ON ALL ORDERS OVER $100 — <a href="#">SHOP NOW</a></div>
+    <div class="topbar-right"><i class="fa-solid fa-globe"></i> English</div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="#" class="logo">
+      <i class="fa-solid fa-ice-cream"></i> Scoops
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#home" class="active">Home</a>
+      <a href="#flavors">Shop</a>
+      <a href="#features">Product</a>
+      <a href="#indulge">Pages</a>
+      <a href="#summer">Blog</a>
+      <a href="#cta" class="buy-now">Buy Now</a>
+    </nav>
+    <div class="header-icons">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <i class="fa-solid fa-user"></i>
+      <div class="icon-badge"><i class="fa-solid fa-heart"></i><span>3</span></div>
+      <div class="icon-badge"><i class="fa-solid fa-bag-shopping"></i><span>5</span></div>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-blob"></div>
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <span class="eyebrow reveal" data-delay="0">— Chill & Indulge</span>
+      <h1 class="reveal" data-delay="100">Freshly Scooped <span class="accent">Happiness</span></h1>
+      <p class="reveal" data-delay="300">Dive into the creamy goodness of our classic and premium flavors. Made with love, fresh ingredients, and a sprinkle of joy.</p>
+      <a href="#flavors" class="btn btn-primary reveal" data-delay="500">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-circle"></div>
+      <img src="images/hero.jpg" alt="Chocolate ice cream cone" class="hero-img float" />
+      <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="container">
+    <div class="section-head">
+      <span class="script">Refreshingly Sweet</span>
+      <h2>Cool Off With <span class="accent">Every Scoop</span></h2>
+    </div>
+    <div class="features-grid">
+      <article class="feature-card reveal-up">
+        <div class="feature-blob blob-pink"></div>
+        <img src="images/feature1.jpg" alt="" />
+        <span class="feature-tag">Taste the Difference</span>
+        <h3>Fresh & Flavorful</h3>
+        <p>Indulge in our wide variety of seasonal classics.</p>
+        <a href="#" class="link">Shop More <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="feature-card reveal-up" style="--d:.15s">
+        <div class="feature-blob blob-green"></div>
+        <img src="images/feature2.jpg" alt="" />
+        <span class="feature-tag">Scoop Up Happiness</span>
+        <h3>Irresistibly Delicious</h3>
+        <p>Come in. Cool off. Smile a little wider.</p>
+        <a href="#" class="link">Shop More <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="feature-card reveal-up" style="--d:.3s">
+        <div class="feature-blob blob-orange"></div>
+        <img src="images/feature3.jpg" alt="" />
+        <span class="feature-tag">Unforgettable Flavors</span>
+        <h3>Chilled to Perfection</h3>
+        <p>Savor the taste of handcrafted joy.</p>
+        <a href="#" class="link">Shop More <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- INDULGE BANNER -->
+<section class="indulge" id="indulge">
+  <div class="container indulge-inner">
+    <div class="indulge-image reveal-left">
+      <img src="images/indulge.jpg" alt="Bowl of ice cream" />
+    </div>
+    <div class="indulge-text reveal-right">
+      <span class="script">Satisfy Your Sweet Tooth</span>
+      <h2>Indulgence In <span class="accent">Every Scoop</span></h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas sit amet ex sed purus luctus pretium. Vivamus lectus odio, ultrices sed condimentum ut, elementum eget justo.</p>
+      <a href="#" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- SUMMER -->
+<section class="summer" id="summer">
+  <div class="container summer-inner">
+    <div class="summer-text reveal-left">
+      <h2>Cool Flavors For <span class="accent">Hot Summer Days</span></h2>
+      <p>Escape the ordinary with our deliciously unique ice cream flavors. From fruity delights to creamy classics, every scoop promises a moment of pure joy.</p>
+      <ul class="bullets">
+        <li><i class="fa-solid fa-circle-check"></i> Artisan Ice Creams</li>
+        <li><i class="fa-solid fa-circle-check"></i> Exotic Ice Cream</li>
+        <li><i class="fa-solid fa-circle-check"></i> Gelato Collection</li>
+        <li><i class="fa-solid fa-circle-check"></i> Kids' Favorites</li>
+      </ul>
+      <a href="#" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="summer-visual reveal-right">
+      <div class="summer-circle"></div>
+      <img src="images/summer.jpg" alt="Sundae" class="float" />
+      <span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span>
+    </div>
+  </div>
+</section>
+
+<!-- FLAVORS -->
+<section class="flavors" id="flavors">
+  <div class="container">
+    <div class="section-head">
+      <span class="script">Freshly Made Just For You</span>
+      <h2>Flavors That <span class="accent">Steal</span> The Show</h2>
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-tab="gourmet">Gourmet Flavors</button>
+        <button class="tab" data-tab="artisan">Artisan</button>
+        <button class="tab" data-tab="exotic">Exotic</button>
+      </div>
+    </div>
+    <div class="flavor-grid" id="flavorGrid">
+      <article class="flavor-card">
+        <div class="flavor-bg bg-pink"></div>
+        <img src="images/flavor1.jpg" alt="" />
+        <p class="brand">Sweet Treats Co.</p>
+        <h4>Caramel Toffee Crunch</h4>
+        <span class="price">$25.00</span>
+        <button class="add-cart"><i class="fa-solid fa-bag-shopping"></i></button>
+      </article>
+      <article class="flavor-card">
+        <div class="flavor-bg bg-rose"></div>
+        <img src="images/flavor2.jpg" alt="" />
+        <p class="brand">ChocoMaster</p>
+        <h4>Double Chocolate Fudge</h4>
+        <span class="price">$25.00</span>
+        <button class="add-cart"><i class="fa-solid fa-bag-shopping"></i></button>
+      </article>
+      <article class="flavor-card">
+        <div class="flavor-bg bg-peach"></div>
+        <img src="images/flavor3.jpg" alt="" />
+        <p class="brand">TropicFlavors</p>
+        <h4>Mango Tango</h4>
+        <span class="price">$21.00</span>
+        <button class="add-cart"><i class="fa-solid fa-bag-shopping"></i></button>
+      </article>
+      <article class="flavor-card">
+        <div class="flavor-bg bg-cream"></div>
+        <img src="images/flavor4.jpg" alt="" />
+        <p class="brand">Sweet Treats Co.</p>
+        <h4>Classic Vanilla Delight</h4>
+        <span class="price">$25.00</span>
+        <button class="add-cart"><i class="fa-solid fa-bag-shopping"></i></button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="cta">
+  <div class="container cta-inner">
+    <h2>Ready to Scoop Some <span class="accent">Happiness?</span></h2>
+    <p>Join thousands of ice cream lovers and treat yourself today.</p>
+    <form class="cta-form" onsubmit="event.preventDefault(); this.querySelector('button').innerHTML='<i class=\'fa-solid fa-check\'></i> Subscribed';">
+      <input type="email" placeholder="Enter your email" required />
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <a href="#" class="logo logo-light"><i class="fa-solid fa-ice-cream"></i> Scoops</a>
+      <p>Crafting joyful ice cream moments since 2010. Made with love and the finest ingredients.</p>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+      </div>
+    </div>
+    <div>
+      <h5>Shop</h5>
+      <a href="#">All Flavors</a><a href="#">Gift Cards</a><a href="#">Bundles</a><a href="#">New Arrivals</a>
+    </div>
+    <div>
+      <h5>Company</h5>
+      <a href="#">About</a><a href="#">Stores</a><a href="#">Careers</a><a href="#">Contact</a>
+    </div>
+    <div>
+      <h5>Support</h5>
+      <a href="#">FAQ</a><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Privacy</a>
+    </div>
+  </div>
+  <div class="footer-bottom container">© 2025 Scoops. All rights reserved.</div>
+</footer>
+
+<!-- SCROLL TO TOP -->
+<button class="to-top" id="toTop" aria-label="Top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
